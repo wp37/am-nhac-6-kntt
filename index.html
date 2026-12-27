@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Học Liệu Số Âm Nhạc 6 (KNTT) — Chủ Đề 1 & 2</title>
+  <meta name="description" content="Website học liệu số tương tác môn Âm nhạc lớp 6 (Kết nối tri thức với cuộc sống): Chủ đề 1 Tuổi học trò & Chủ đề 2 Cuộc sống tươi đẹp với đàn Piano ảo, Phòng thí nghiệm âm thanh, Sáo Recorder, Kèn phím và trắc nghiệm." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-unit="1">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" id="brandHome">
+        <div class="brand-mark" aria-hidden="true">&#9835;</div>
+        <div>
+          <div class="brand-title">Âm Nhạc 6 · Kết Nối Tri Thức</div>
+          <div class="brand-sub">Học liệu số tương tác chuyên sâu — Chủ đề 1 &amp; 2</div>
+        </div>
+      </a>
+
+      <nav class="unit-switcher" aria-label="Chọn chủ đề">
+        <button type="button" class="unit-tab active" data-unit-tab="1" id="tabUnit1">Chủ đề 1: Tuổi học trò</button>
+        <button type="button" class="unit-tab" data-unit-tab="2" id="tabUnit2">Chủ đề 2: Cuộc sống tươi đẹp</button>
+      </nav>
+
+      <div class="header-actions">
+        <div class="progress-chip" title="Tiến độ hoàn thành các mục học">
+          <span>Tiến độ:</span>
+          <strong id="progressCount">0/11</strong>
+        </div>
+        <button type="button" class="icon-btn" id="projectorBtn" aria-pressed="false" title="Tăng cỡ chữ khi trình chiếu trên lớp">
+          Trình chiếu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Tổng quan chủ đề">
+      <div class="hero-card" id="heroContainer"></div>
+    </section>
+
+    <section class="workspace" aria-label="Không gian học tập tương tác">
+      <aside class="lesson-nav" aria-label="Mục lục bài học">
+        <div class="lesson-nav-title" id="navHeading">Nội dung chủ đề</div>
+        <ul class="lesson-list" id="lessonList"></ul>
+      </aside>
+
+      <article class="lesson-stage" id="lessonStage" aria-live="polite"></article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    Học liệu số tương tác biên soạn bám sát chương trình <strong>SGK Âm nhạc 6 – Kết nối tri thức với cuộc sống</strong>.
+    Âm thanh tổng hợp trực tiếp bằng Web Audio API — hoạt động mượt trên máy tính, bảng tương tác và điện thoại.
+  </footer>
+
+  <script src="js/audio.js"></script>
+  <script src="js/notation.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
